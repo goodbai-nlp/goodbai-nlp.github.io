@@ -3,11 +3,17 @@
 Please go to [Google Scholar](https://scholar.google.com/citations?user=wqK7rRgAAAAJ) for a complete list of publications.
 
 ## [Recent work on LLMs]
-- ``NeurIPS 2026`` [Instruction Anchor: Dissecting the Mechanistic Dynamics of Modality Arbitration](to-be-public) [[code](to-be-public)]   
+- ``AAAI 2027`` [Hi-TTRL: Regulating Consensus with Hints for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.03545) [[code](to-be-public)]   
+Kunbin Xu, Xingzuo Li, **Xuefeng Bai**, Kehai Chen.
+- ``AAAI 2027`` [State-Conditioned Latent Transition Adaptation for Multimodal Reasoning](to-be-public) [[code](to-be-public)]   
+Chuyang Sun, Yu Zhang, Yuwei Wang, **Xuefeng Bai**<sup>✉</sup>.
+- ``AAAI 2027`` [Policy Speaks Volumes: Persona-Profile-to-Policy Optimization for Role-Playing Agents](to-be-public) [[code](to-be-public)]   
+Yihong Tang, Kehai Chen, Long Bang, **Xuefeng Bai**, Mingzhen Zhou, Zheng Shuai, Min Zhang.
+- ``NeurIPS 2026`` [Instruction Anchor: Dissecting the Mechanistic Dynamics of Modality Arbitration](https://openreview.net/forum?id=i55gKixTsv) [[code](to-be-public)]   
 Yu Zhang, Mufan Xu, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Pengfei Zhang, Yang Xiang, Min Zhang. 
-- ``NeurIPS 2026`` [Know Where You Stand: Memory-Source Choice in Long-Context Dialogue Agents](to-be-public) [[code](to-be-public)]   
+- ``NeurIPS 2026`` [Know Where You Stand: Memory-Source Choice in Long-Context Dialogue Agents](https://openreview.net/forum?id=hqutYPsYtb) [[code](to-be-public)]   
 Caishen Zhou, Yihong Tang, **Xuefeng Bai**, Kehai Chen,  Min Zhang. 
-- ``NeurIPS 2026`` [GUITAR: Structured Failure Diagnosis of GUI Agents via State Transitions](to-be-public) [[code](to-be-public)]   
+- ``NeurIPS 2026`` [GUITAR: Structured Failure Diagnosis of GUI Agents via State Transitions](https://openreview.net/forum?id=3bg3fAhQJU) [[code](to-be-public)]   
 Shaoqing Zhang, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Zhuosheng Zhang, Pengfei Zhang, Yang Xiang<sup>✉</sup>, Min Zhang. 
 - ``ICML 2026 (splotlight)`` [Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with Disentangled Alignment and Structure-aware Guidance](https://openreview.net/pdf?id=PN7l7mBPDO) [[code](https://github.com/AAAndy-Zhu/TableVLM)]   
 Yingjie Zhu, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Yang Xiang, Youcheng Pan, Xiaoqiang Zhou, Min Zhang.
@@ -39,7 +45,7 @@ Xingzuo Li, Kehai Chen, Yunfei Long, **Xuefeng Bai**<sup>✉</sup>, Yong Xu, Min
 Andong Chen, Lianzhang Lou, Kehai Chen, **Xuefeng Bai**<sup>✉</sup>, Yang Xiang, Muyun Yang, Tiejun Zhao, Min Zhang. 
 - ``ICML 2025`` [Handling Imbalanced Pseudolabels for Vision-Language Models with Concept Alignment and Confusion-Aware Calibrated Margin](https://openreview.net/forum?id=QIL44dSUPo) [[code](https://github.com/Noahwangyuchen/CAP)]   
 Yuchen Wang, **Xuefeng Bai**<sup>✉</sup>, Xiucheng Li, Weili Guan, Liqiang Nie and Xinyang Chen<sup>✉</sup>. 
-- ``IJCAI 2025`` [A Survey on the Feedback Mechanism of LLM-based AI Agents](to-be-public) [[code](https://github.com/kevinson7515/Agents-Feedback-Mechanisms)]  
+- ``IJCAI 2025`` [A Survey on the Feedback Mechanism of LLM-based AI Agents](https://ijcai.org/proceedings/2025/1175) [[code](https://github.com/kevinson7515/Agents-Feedback-Mechanisms)]  
 Zhipeng Liu, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Xinyang Chen, Xiucheng Li, Yang Xiang, Jin Liu, Hong-Dong Li, Yaowei Wang, Liqiang Nie and Min Zhang. 
 - ``ACL 2025`` [Efficient Safety Alignment of Large Language Models via Preference Re-ranking and Representation-based Reward Modeling](https://aclanthology.org/2025.acl-long.1504/) [[code](https://github.com/Fioraz1001/RBRM)]
 Qiyuan Deng, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Yaowei Wang, Liqiang Nie, Min Zhang.   

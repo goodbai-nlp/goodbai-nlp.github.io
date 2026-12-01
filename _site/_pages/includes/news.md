@@ -1,4 +1,7 @@
 # 🔥 News
+
+{% capture news_content %}
+- *Dec. 2026*: &nbsp;🎉🎉 Three papers are accepted at AAAI2027.
 - *Sep. 2026*: &nbsp;🎉🎉 Three papers are accepted at NeurIPS2026.
 - *Jul. 2026*: &nbsp;🎉🎉 One papers is accepted at TKDE.
 - *Apr. 2026*: &nbsp;🎉🎉 Five papers are accepted at ICML2026, one <span style="color: red; font-weight: bold;">Splotlight</span>(top 2.2%).
@@ -16,3 +19,17 @@
 - *Jul. 2024*: &nbsp;🎉🎉 One paper is accepted at CoLM2024.
 - *May 2024*: &nbsp;🎉🎉 Two papers are accepted at ACL2024, one main conference and one findings.
 - *May 2023*: &nbsp;🎉🎉 Two papers are accepted at ACL2023, one main conference and one findings.
+{% endcapture %}
+{% capture news_linebreak %}
+{% endcapture %}
+{% assign news_items = news_content | strip | split: news_linebreak %}
+{{ news_items | slice: 0, 10 | join: news_linebreak }}
+
+{% if news_items.size > 10 %}
+<details markdown="1">
+<summary>Show older news</summary>
+
+{{ news_items | slice: 10, news_items.size | join: news_linebreak }}
+
+</details>
+{% endif %}
