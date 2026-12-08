@@ -1,6 +1,6 @@
 # 📝 Selected Publications 
 
-Please go to [Google Scholar](https://scholar.google.com/citations?user=wqK7rRgAAAAJ) for a complete list of publications.
+Browse the [full publication list]({{ '/publications/' | relative_url }}) or visit [Google Scholar](https://scholar.google.com/citations?user=wqK7rRgAAAAJ).
 
 ## [Recent work on LLMs]
 - ``AAAI 2027`` [Hi-TTRL: Regulating Consensus with Hints for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.03545) [[code](to-be-public)]   

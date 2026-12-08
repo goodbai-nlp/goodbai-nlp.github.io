@@ -67,6 +67,7 @@ include:
   - files
 exclude:
   - docs
+  - my_paper
   - google_scholar_crawler
   - "*.sublime-project"
   - "*.sublime-workspace"
