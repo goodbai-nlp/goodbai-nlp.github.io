@@ -3,8 +3,28 @@
 Browse the [full publication list]({{ '/publications/' | relative_url }}) or visit [Google Scholar](https://scholar.google.com/citations?user=wqK7rRgAAAAJ).
 
 ## [Recent work on LLMs]
+- ``ICLR 2027`` [Think in Rows and Columns: Decoupled Latent Visual Reasoning for Multimodal Tables](https://openreview.net/forum?id=cRg9l0vFCI) [[code](to-be-public)]  
+Yingjie Zhu, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Kehai Chen.
+- ``ICLR 2027`` [Keep It in Mind: Implicit Memory via Latent-Space Knowledge Augmentation](https://openreview.net/forum?id=LECCqVT5Sw) [[code](to-be-public)]  
+Caishen Zhou, **Xuefeng Bai**, Ning Ruan, Xun Zhou, Kehai Chen.
+- ``ICLR 2027`` [Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning](https://openreview.net/forum?id=2bKsbubhS2) [[code](to-be-public)]  
+Hongbin Zhang, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Jinpeng Wang, Kehai Chen.
+- ``ICLR 2027`` [Construct, Replay, and Reason: Visual-Semantic Latent Block for Multi-modal Reasoning](https://openreview.net/forum?id=Z5cwKjUXtQ) [[code](to-be-public)]  
+Zhiyu Yin, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Kehai Chen.
+- ``ICLR 2027`` [The Heavy-Tail Behavior of Adam: Sharp Rates and a Phase Transition at p = 6/5](https://openreview.net/forum?id=CJCpJv0txP) [[code](to-be-public)]  
+Ruinan Jin, Hao Zhou, **Xuefeng Bai**, Zhiyong Wang.
+- ``ICLR 2027`` [EduMCTS: Improving Large Language Model Reasoning through Adaptive Pedagogical Interaction](https://openreview.net/forum?id=lwoSRI7U8V) [[code](to-be-public)]  
+Liang Yue, Yihong Tang, **Xuefeng Bai**, Yuyang Zhang, Xiaoguang Li, Kehai Chen.
+- ``ICLR 2027`` [ConGUIBench: Controlled Diagnostics for Multi-Constraint GUI Agents](https://openreview.net/forum?id=eRe3da0Fhq) [[code](to-be-public)]  
+Shaoqing Zhang, Yaoyin Zhang, **Xuefeng Bai**, Pengfei Zhang, Yang Xiang, Kehai Chen.
+- ``ICLR 2027`` [SERA: Scale-Equalized Rollout Allocation for Maximum Likelihood Reinforcement Learning](https://openreview.net/forum?id=QgFykzzb4A) [[code](to-be-public)]  
+Zihao Chen, Fanxiang Xiong, Hongran Ren, **Xuefeng Bai**, Zhongxiang Dai, Kehai Chen, Zhiguo Zhang, Zhiyong Wang, Yu Cheng.
+- ``ICLR 2027`` [AgentReroute: Training LLMs to Correct Agent Trajectories with Reinforcement Learning](https://openreview.net/forum?id=JDZIxdJ9Dh) [[code](to-be-public)]  
+Yihong Tang, Guanqi Lin, Kehai Chen, **Xuefeng Bai**, Yuyang Zhang, Xiaoguang Li, Min Zhang.
+- ``ICLR 2027`` [From Documentation to Action: Learning to Register Unseen Tools for LLM Agents](https://openreview.net/forum?id=buAzevzEN7) [[code](to-be-public)]  
+Jinchao Hu, Ziang Jiao, Meizhi Zhong, **Xuefeng Bai**, Kehai Chen.
 - ``AAAI 2027`` [Hi-TTRL: Regulating Consensus with Hints for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.03545) [[code](to-be-public)]   
-Kunbin Xu, Xingzuo Li, **Xuefeng Bai**, Kehai Chen.
+Kunbin Xu, Xingzuo Li, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen.
 - ``AAAI 2027`` [State-Conditioned Latent Transition Adaptation for Multimodal Reasoning](to-be-public) [[code](to-be-public)]   
 Chuyang Sun, Yu Zhang, Yuwei Wang, **Xuefeng Bai**<sup>✉</sup>.
 - ``AAAI 2027`` [Policy Speaks Volumes: Persona-Profile-to-Policy Optimization for Role-Playing Agents](to-be-public) [[code](to-be-public)]   

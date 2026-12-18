@@ -1,6 +1,7 @@
 # 🔥 News
 
 {% capture news_content %}
+- *Dec. 2026*: &nbsp;🎉🎉 Ten papers have been accepted to ICLR 2027.
 - *Dec. 2026*: &nbsp;🎉🎉 Three papers are accepted at AAAI2027.
 - *Sep. 2026*: &nbsp;🎉🎉 Three papers are accepted at NeurIPS2026.
 - *Jul. 2026*: &nbsp;🎉🎉 One papers is accepted at TKDE.
@@ -8,6 +9,7 @@
 - *Apr. 2026*: &nbsp;🎉🎉 Three papers are accepted at ACL2026, one main conference and two findings.
 - *Mar. 2026*: &nbsp;🎉🎉 We will host the second share task on Classical Chinese Poetry Appreciation at CCL 2026.
 - *Jan. 2026*: &nbsp;🎉🎉 Two papers are accepted at ICLR2026.
+- *Dec. 2025*: &nbsp;🎉🎉 I will serve as a Workshop Chair for AACL 2026.
 - *Sep. 2025*: &nbsp;🎉🎉 Two papers are accepted at NeurIPS2025.
 - *Aug. 2025*: &nbsp;🎉🎉 Two papers are accepted at EMNLP2025, both are main conference.
 - *Jul. 2025*: &nbsp;🎉🎉 Won the championship at the CAMRP2025 evaluation task.

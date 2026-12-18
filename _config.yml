@@ -68,6 +68,7 @@ include:
 exclude:
   - docs
   - my_paper
+  - "ICLR 2027 Conference Authors _ OpenReview.pdf"
   - google_scholar_crawler
   - "*.sublime-project"
   - "*.sublime-workspace"
