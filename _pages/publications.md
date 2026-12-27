@@ -13,6 +13,7 @@ permalink: /publications/
 
 ### 2027
 
+{% comment %}
 - Yingjie Zhu, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Kehai Chen. 2027. [Think in Rows and Columns: Decoupled Latent Visual Reasoning for Multimodal Tables](https://openreview.net/forum?id=cRg9l0vFCI). The Fifteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
 - Caishen Zhou, **Xuefeng Bai**, Ning Ruan, Xun Zhou, Kehai Chen. 2027. [Keep It in Mind: Implicit Memory via Latent-Space Knowledge Augmentation](https://openreview.net/forum?id=LECCqVT5Sw). The Fifteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
 - Hongbin Zhang, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Jinpeng Wang, Kehai Chen. 2027. [Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning](https://openreview.net/forum?id=2bKsbubhS2). The Fifteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
@@ -23,6 +24,7 @@ permalink: /publications/
 - Zihao Chen, Fanxiang Xiong, Hongran Ren, **Xuefeng Bai**, Zhongxiang Dai, Kehai Chen, Zhiguo Zhang, Zhiyong Wang, Yu Cheng. 2027. [SERA: Scale-Equalized Rollout Allocation for Maximum Likelihood Reinforcement Learning](https://openreview.net/forum?id=QgFykzzb4A). The Fifteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
 - Yihong Tang, Guanqi Lin, Kehai Chen, **Xuefeng Bai**, Yuyang Zhang, Xiaoguang Li, Min Zhang. 2027. [AgentReroute: Training LLMs to Correct Agent Trajectories with Reinforcement Learning](https://openreview.net/forum?id=JDZIxdJ9Dh). The Fifteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
 - Jinchao Hu, Ziang Jiao, Meizhi Zhong, **Xuefeng Bai**, Kehai Chen. 2027. [From Documentation to Action: Learning to Register Unseen Tools for LLM Agents](https://openreview.net/forum?id=buAzevzEN7). The Fifteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
+{% endcomment %}
 - Kunbin Xu, Xingzuo Li, **Xuefeng Bai**, Kehai Chen. 2027. [Hi-TTRL: Regulating Consensus with Hints for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.03545). The 41st AAAI Conference on Artificial Intelligence (**AAAI**). (CCF-A)
 - Chuyang Sun, Yu Zhang, Yuwei Wang, **Xuefeng Bai**#. 2027. State-Conditioned Latent Transition Adaptation for Multimodal Reasoning. The 41st AAAI Conference on Artificial Intelligence (**AAAI**). (CCF-A)
 - Yihong Tang, Kehai Chen, Long Bang, **Xuefeng Bai**, Mingzhen Zhou, Zheng Shuai, Min Zhang. 2027. Policy Speaks Volumes: Persona-Profile-to-Policy Optimization for Role-Playing Agents. The 41st AAAI Conference on Artificial Intelligence (**AAAI**). (CCF-A)
@@ -37,8 +39,10 @@ permalink: /publications/
 - Yu Zhang, Jinlong Ma, Yongshuai Hou, **Xuefeng Bai**#, Kehai Chen, Yang Xiang, Jun Yu, Min Zhang. 2026. [Evaluating and Steering Modality Preferences in Multi-modal LLMs](https://openreview.net/forum?id=sWW6lvti8X). Forty-third International Conference on Machine Learning (**ICML**). (CCF-A)
 - Hongbin Zhang, Kehai Chen, **Xuefeng Bai**#, Youcheng Pan, Yang Xiang, Jinpeng Wang, Min Zhang. 2026. [Mitigating Translationese Bias in Multilingual LLM-as-a-Judge via Disentangled Information Bottleneck](https://openreview.net/forum?id=yW5LkzZN0T). Forty-third International Conference on Machine Learning (**ICML**). (CCF-A)
 - Xufei Lv, Kehai Chen, Haoyuan Sun, **Xuefeng Bai**#, Min Zhang, Houde Liu#. 2026. [The Secret Engine Behind RLHF: It's Contrastive Learning All Along](https://openreview.net/forum?id=MJ25gbGhPu). Forty-third International Conference on Machine Learning (**ICML**). (CCF-A)
+{% comment %}
 - Hongbin Zhang, Kehai Chen, **Xuefeng Bai**#, Yang Xiang#, Min Zhang. 2026. [Evaluating and Improving Cultural Awareness of Reward Models for LLM Alignment](https://openreview.net/forum?id=WhSzqsMhfZ). The Fourteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
 - Yuchen Song, Andong Chen, Wenxin Zhu, Kehai Chen, **Xuefeng Bai**#, Muyun Yang, Tiejun Zhao#. 2026. [Culture In a Frame: C<sup>3</sup>B as a Comic-Based Benchmark for Multimodal Culturally Awareness](https://openreview.net/forum?id=jvPdTOSTVl). The Fourteenth International Conference on Learning Representations (**ICLR**). (CCF-A)
+{% endcomment %}
 - Weiyang Huang, **Xuefeng Bai**#, Kehai Chen, Xinyang Chen, Yibin Chen, Weili Guan, Min Zhang. 2026. [SAT: Balancing Reasoning Accuracy and Efficiency with Stepwise Adaptive Thinking](https://aclanthology.org/2026.acl-long.2009/). Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (**ACL**). 43384-43402. (CCF-A)
 - Jinlong Ma, Yu Zhang, **Xuefeng Bai**#, Kehai Chen, Yuwei Wang, Zeming Liu#, Jun Yu, Min Zhang. 2026. [Beyond Unimodal Shortcuts: MLLMs as Cross-Modal Reasoners for Grounded Named Entity Recognition](https://aclanthology.org/2026.findings-acl.2162/). Findings of the Association for Computational Linguistics (**ACL**). 43518-43539.
 - Yingjie Zhu, **Xuefeng Bai**#, Xinyu Tang, Kehai Chen, Min Zhang. 2026. Overview of CCL26-Eval Task 9: The Second Chinese Classical Poetry Appreciation Evaluation Task. Proceedings of the 25th Chinese National Conference on Computational Linguistics – Evaluations (**CCL**).

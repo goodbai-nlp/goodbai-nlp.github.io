@@ -3,6 +3,7 @@
 Browse the [full publication list]({{ '/publications/' | relative_url }}) or visit [Google Scholar](https://scholar.google.com/citations?user=wqK7rRgAAAAJ).
 
 ## [Recent work on LLMs]
+{% comment %}
 - ``ICLR 2027`` [Think in Rows and Columns: Decoupled Latent Visual Reasoning for Multimodal Tables](https://openreview.net/forum?id=cRg9l0vFCI) [[code](to-be-public)]  
 Yingjie Zhu, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Kehai Chen.
 - ``ICLR 2027`` [Keep It in Mind: Implicit Memory via Latent-Space Knowledge Augmentation](https://openreview.net/forum?id=LECCqVT5Sw) [[code](to-be-public)]  
@@ -23,6 +24,7 @@ Zihao Chen, Fanxiang Xiong, Hongran Ren, **Xuefeng Bai**, Zhongxiang Dai, Kehai 
 Yihong Tang, Guanqi Lin, Kehai Chen, **Xuefeng Bai**, Yuyang Zhang, Xiaoguang Li, Min Zhang.
 - ``ICLR 2027`` [From Documentation to Action: Learning to Register Unseen Tools for LLM Agents](https://openreview.net/forum?id=buAzevzEN7) [[code](to-be-public)]  
 Jinchao Hu, Ziang Jiao, Meizhi Zhong, **Xuefeng Bai**, Kehai Chen.
+{% endcomment %}
 - ``AAAI 2027`` [Hi-TTRL: Regulating Consensus with Hints for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.03545) [[code](to-be-public)]   
 Kunbin Xu, Xingzuo Li, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen.
 - ``AAAI 2027`` [State-Conditioned Latent Transition Adaptation for Multimodal Reasoning](to-be-public) [[code](to-be-public)]   
@@ -49,10 +51,12 @@ Xufei Lv, Kehai Chen, Haoyuan Sun, **Xuefeng Bai**<sup>✉</sup>, Min Zhang, Hou
 Weiyang Huang, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Xinyang Chen, Yibin Chen, Weili Guan, Min Zhang.
 - ``ACL 2026 (Findings)`` [Beyond Unimodal Shortcuts: MLLMs as Cross-Modal Reasoners for Grounded Named Entity Recognition](https://aclanthology.org/2026.findings-acl.2162.pdf) [[code](https://github.com/aaaalonga/MCR)]   
 Jinlong Ma, Yu Zhang, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Yuwei Wang, Zeming Liu<sup>✉</sup>, Jun Yu, Min Zhang.
+{% comment %}
 - ``ICLR 2026`` [Evaluating and Improving Cultural Awareness of Reward Models for LLM Alignment](https://openreview.net/forum?id=WhSzqsMhfZ) [[code](to-be-public)]  
 Hongbin Zhang, Kehai Chen, **Xuefeng Bai**<sup>✉</sup>, Yang Xiang<sup>✉</sup>, Min Zhang.
 - ``ICLR 2026`` [Culture In a Frame: C<sup>3</sup>B as a Comic-Based Benchmark for Multimodal Culturally Awareness](https://openreview.net/forum?id=jvPdTOSTVl) [[code](https://c3b-benchmark.github.io/)]  
 Yuchen Song, Andong Chen, Wenxin Zhu, Kehai Chen, **Xuefeng Bai**<sup>✉</sup>, Muyun Yang, Tiejun Zhao<sup>✉</sup>.
+{% endcomment %}
 - ``TKDE 2026`` [Structure Pruning with LLMs for Knowledge Graph Question Answering](https://ieeexplore.ieee.org/abstract/document/11647748/) [[code](to-be-public)]   
 Mufan Xu, Kehai Chen, **Xuefeng Bai**, Muyun Yang, Tiejun Zhao, Min Zhang.
 - ``NeurIPS 2025`` [Exploring Translation Mechanism of Large Language Models](https://openreview.net/pdf?id=3QjESmXftM) [[code](https://github.com/AzureStarz/exploring_translation_mechanism)]    
