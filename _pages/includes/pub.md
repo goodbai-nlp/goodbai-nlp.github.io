@@ -8,8 +8,6 @@ Browse the [full publication list]({{ '/publications/' | relative_url }}) or vis
 Yingjie Zhu, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Kehai Chen.
 - ``ICLR 2027`` [Keep It in Mind: Implicit Memory via Latent-Space Knowledge Augmentation](https://openreview.net/forum?id=LECCqVT5Sw) [[code](to-be-public)]  
 Caishen Zhou, **Xuefeng Bai**, Ning Ruan, Xun Zhou, Kehai Chen.
-- ``ICLR 2027`` [Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning](https://openreview.net/forum?id=2bKsbubhS2) [[code](to-be-public)]  
-Hongbin Zhang, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Jinpeng Wang, Kehai Chen.
 - ``ICLR 2027`` [Construct, Replay, and Reason: Visual-Semantic Latent Block for Multi-modal Reasoning](https://openreview.net/forum?id=Z5cwKjUXtQ) [[code](to-be-public)]  
 Zhiyu Yin, **Xuefeng Bai**, Youcheng Pan, Yang Xiang, Kehai Chen.
 - ``ICLR 2027`` [The Heavy-Tail Behavior of Adam: Sharp Rates and a Phase Transition at p = 6/5](https://openreview.net/forum?id=CJCpJv0txP) [[code](to-be-public)]  
@@ -43,8 +41,6 @@ Yingjie Zhu, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Yang Xiang, Youcheng Pan
 Zirui Li, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Yizhi Li, Jian Yang, Chenghua Lin, Min Zhang.
 - ``ICML 2026`` Evaluating and Steering Modality Preferences in Multi-modal LLMs{% comment %}[paper URL](https://openreview.net/pdf?id=sWW6lvti8X) [[code](https://github.com/EchoDreamer/Modality-Preference)]{% endcomment %}  
 Yu Zhang, Jinlong Ma, Yongshuai Hou, **Xuefeng Bai**<sup>✉</sup>, Kehai Chen, Yang Xiang, Jun Yu, Min Zhang.
-- ``ICML 2026`` Mitigating Translationese Bias in Multilingual LLM-as-a-Judge via Disentangled Information Bottleneck{% comment %}[paper URL](https://openreview.net/pdf?id=yW5LkzZN0T) [[code](to-be-public)]{% endcomment %}  
-Hongbin Zhang, Kehai Chen, **Xuefeng Bai**<sup>✉</sup>, Youcheng Pan, Yang Xiang, Jinpeng Wang, Min Zhang.
 - ``ICML 2026`` The Secret Engine Behind RLHF: It's Contarstive Learning All Along{% comment %}[paper URL](https://openreview.net/pdf?id=MJ25gbGhPu) [[code](https://github.com/Mutual-Information-Optimisation/MIO)]{% endcomment %}  
 Xufei Lv, Kehai Chen, Haoyuan Sun, **Xuefeng Bai**<sup>✉</sup>, Min Zhang, Houde Liu<sup>✉</sup>.
 - ``ACL 2026`` SAT: Balancing Reasoning Accuracy and Efficiency with Stepwise Adaptive Thinking{% comment %}[paper URL](https://aclanthology.org/2026.acl-long.2009.pdf) [[code](https://github.com/byxw13/SAT_Code)]{% endcomment %}  
